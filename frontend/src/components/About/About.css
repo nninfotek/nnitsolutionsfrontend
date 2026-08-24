@@ -1,0 +1,859 @@
+/* ===============================================================
+   ABOUT SECTION
+=============================================================== */
+
+.about-section {
+
+    position: relative;
+
+    width: 100%;
+
+    padding: 110px 0 100px;
+
+    overflow: hidden;
+
+    color: #0f172a;
+
+}
+
+
+/* ===============================================================
+   ABOUT BACKGROUND IMAGE
+=============================================================== */
+
+.about-background {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 0;
+
+    background-image:
+
+        url("../../assets/images/about/about-background.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+}
+
+
+/* ===============================================================
+   BACKGROUND OVERLAY
+=============================================================== */
+
+.about-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 1;
+
+    background:
+
+        linear-gradient(
+
+            180deg,
+
+            rgba(248,250,252,0.25),
+
+            rgba(255,255,255,0.55)
+
+        );
+
+}
+
+
+/* ===============================================================
+   MAIN CONTAINER
+=============================================================== */
+
+.about-container {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: min(
+
+        1250px,
+
+        calc(100% - 80px)
+
+    );
+
+    margin: 0 auto;
+
+}
+
+
+/* ===============================================================
+   SECTION HEADER
+=============================================================== */
+
+.about-header {
+
+    max-width: 850px;
+
+    margin: 0 auto 70px;
+
+    text-align: center;
+
+}
+
+
+/* ===============================================================
+   SMALL LABEL
+=============================================================== */
+
+.about-label {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    color: #2563eb;
+
+    background: rgba(37,99,235,0.08);
+
+    border: 1px solid rgba(37,99,235,0.15);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+}
+
+
+/* ===============================================================
+   MAIN HEADING
+=============================================================== */
+
+.about-header h2 {
+
+    margin-top: 18px;
+
+    margin-bottom: 20px;
+
+    font-size: clamp(
+
+        34px,
+
+        4vw,
+
+        52px
+
+    );
+
+    line-height: 1.1;
+
+    font-weight: 900;
+
+    letter-spacing: -1.5px;
+
+    color: #0f172a;
+
+}
+
+
+.about-header h2 span {
+
+    color: #2563eb;
+
+}
+
+
+/* ===============================================================
+   HEADER DESCRIPTION
+=============================================================== */
+
+.about-header p {
+
+    max-width: 760px;
+
+    margin: 0 auto;
+
+    color: #475569;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+}
+
+
+/* ===============================================================
+   MAIN CONTENT
+=============================================================== */
+
+.about-content {
+
+    display: grid;
+
+    grid-template-columns:
+
+        minmax(0, 0.9fr)
+
+        minmax(0, 1.1fr);
+
+    gap: 70px;
+
+    align-items: center;
+
+}
+
+
+/* ===============================================================
+   IMAGE WRAPPER
+=============================================================== */
+
+.about-image-wrapper {
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+
+/* ===============================================================
+   IMAGE BOX
+=============================================================== */
+
+.about-image-box {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 540px;
+
+    padding: 10px;
+
+    border-radius: 30px;
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            rgba(37,99,235,0.18),
+
+            rgba(6,182,212,0.10)
+
+        );
+
+}
+
+
+/* ===============================================================
+   MAIN IMAGE
+=============================================================== */
+
+.about-image {
+
+    display: block;
+
+    width: 100%;
+
+    border-radius: 24px;
+
+    object-fit: cover;
+
+    box-shadow:
+
+        0 25px 60px
+
+        rgba(15,23,42,0.18);
+
+}
+
+
+/* ===============================================================
+   FLOATING IMAGE BADGE
+=============================================================== */
+
+.about-image-badge {
+
+    position: absolute;
+
+    right: -25px;
+
+    bottom: 35px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 18px 22px;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.94);
+
+    border: 1px solid rgba(255,255,255,0.8);
+
+    box-shadow:
+
+        0 20px 45px
+
+        rgba(15,23,42,0.15);
+
+}
+
+
+.about-image-badge strong {
+
+    color: #2563eb;
+
+    font-size: 30px;
+
+    line-height: 1;
+
+    font-weight: 900;
+
+}
+
+
+.about-image-badge span {
+
+    margin-top: 5px;
+
+    color: #64748b;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+}
+
+
+/* ===============================================================
+   ABOUT INFORMATION
+=============================================================== */
+
+.about-info {
+
+    min-width: 0;
+
+}
+
+
+/* ===============================================================
+   SMALL TITLE
+=============================================================== */
+
+.about-small-title {
+
+    color: #2563eb;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* ===============================================================
+   ABOUT HEADING
+=============================================================== */
+
+.about-info h3 {
+
+    margin-top: 12px;
+
+    color: #0f172a;
+
+    font-size: clamp(
+
+        30px,
+
+        3vw,
+
+        42px
+
+    );
+
+    line-height: 1.15;
+
+    font-weight: 900;
+
+}
+
+
+.about-info h3 span {
+
+    color: #2563eb;
+
+}
+
+
+/* ===============================================================
+   ABOUT DESCRIPTION
+=============================================================== */
+
+.about-info > p {
+
+    margin-top: 18px;
+
+    color: #475569;
+
+    font-size: 15px;
+
+    line-height: 1.85;
+
+}
+
+
+/* ===============================================================
+   FEATURE GRID
+=============================================================== */
+
+.about-features {
+
+    display: grid;
+
+    grid-template-columns:
+
+        repeat(2, minmax(0,1fr));
+
+    gap: 18px;
+
+    margin-top: 30px;
+
+}
+
+
+/* ===============================================================
+   FEATURE CARD
+=============================================================== */
+
+.about-feature-card {
+
+    display: flex;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.82);
+
+    border: 1px solid rgba(148,163,184,0.15);
+
+    box-shadow:
+
+        0 12px 35px
+
+        rgba(15,23,42,0.06);
+
+    backdrop-filter: blur(10px);
+
+    transition:
+
+        box-shadow 0.3s ease,
+
+        border-color 0.3s ease;
+
+}
+
+
+.about-feature-card:hover {
+
+    border-color:
+
+        rgba(37,99,235,0.25);
+
+    box-shadow:
+
+        0 20px 45px
+
+        rgba(37,99,235,0.12);
+
+}
+
+
+/* ===============================================================
+   FEATURE ICON
+=============================================================== */
+
+.about-feature-icon {
+
+    flex-shrink: 0;
+
+    width: 46px;
+
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 13px;
+
+    color: white;
+
+    font-size: 19px;
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #2563eb,
+
+            #06b6d4
+
+        );
+
+    box-shadow:
+
+        0 8px 20px
+
+        rgba(37,99,235,0.20);
+
+}
+
+
+/* ===============================================================
+   FEATURE CONTENT
+=============================================================== */
+
+.about-feature-content h4 {
+
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+}
+
+
+.about-feature-content p {
+
+    margin-top: 6px;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ===============================================================
+   ABOUT STATS
+=============================================================== */
+
+.about-stats {
+
+    display: grid;
+
+    grid-template-columns:
+
+        repeat(4, minmax(0,1fr));
+
+    margin-top: 80px;
+
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    background:
+
+        rgba(255,255,255,0.85);
+
+    border:
+
+        1px solid
+
+        rgba(148,163,184,0.15);
+
+    box-shadow:
+
+        0 20px 50px
+
+        rgba(15,23,42,0.08);
+
+    backdrop-filter: blur(15px);
+
+}
+
+
+/* ===============================================================
+   STAT CARD
+=============================================================== */
+
+.about-stat-card {
+
+    position: relative;
+
+    padding: 28px 20px;
+
+    text-align: center;
+
+}
+
+
+.about-stat-card:not(:last-child)::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 25%;
+
+    right: 0;
+
+    width: 1px;
+
+    height: 50%;
+
+    background: rgba(148,163,184,0.2);
+
+}
+
+
+/* ===============================================================
+   STAT ICON
+=============================================================== */
+
+.about-stat-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    margin: 0 auto 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #2563eb;
+
+    background: rgba(37,99,235,0.08);
+
+}
+
+
+/* ===============================================================
+   STAT VALUE
+=============================================================== */
+
+.about-stat-card strong {
+
+    display: block;
+
+    color: #2563eb;
+
+    font-size: 28px;
+
+    font-weight: 900;
+
+}
+
+
+/* ===============================================================
+   STAT LABEL
+=============================================================== */
+
+.about-stat-card h4 {
+
+    margin-top: 4px;
+
+    color: #0f172a;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+}
+
+
+/* ===============================================================
+   STAT DESCRIPTION
+=============================================================== */
+
+.about-stat-card p {
+
+    margin-top: 3px;
+
+    color: #64748b;
+
+    font-size: 10px;
+
+}
+
+
+/* ===============================================================
+   TABLET
+=============================================================== */
+
+@media (max-width: 1000px) {
+
+    .about-content {
+
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+
+    }
+
+    .about-image-wrapper {
+
+        order: 1;
+
+    }
+
+    .about-info {
+
+        order: 2;
+
+    }
+
+    .about-image-box {
+
+        max-width: 650px;
+
+    }
+
+}
+
+
+/* ===============================================================
+   MOBILE
+=============================================================== */
+
+@media (max-width: 700px) {
+
+    .about-section {
+
+        padding: 80px 0;
+
+    }
+
+    .about-container {
+
+        width:
+
+            calc(100% - 36px);
+
+    }
+
+    .about-header {
+
+        margin-bottom: 50px;
+
+    }
+
+    .about-header p {
+
+        font-size: 14px;
+
+    }
+
+    .about-features {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .about-image-badge {
+
+        right: 10px;
+
+        bottom: 20px;
+
+    }
+
+    .about-stats {
+
+        grid-template-columns:
+
+            repeat(2,1fr);
+
+    }
+
+    .about-stat-card:nth-child(2)::after {
+
+        display: none;
+
+    }
+
+    .about-stat-card:nth-child(1)::after,
+
+    .about-stat-card:nth-child(3)::after {
+
+        display: block;
+
+    }
+
+}
+
+
+/* ===============================================================
+   SMALL MOBILE
+=============================================================== */
+
+@media (max-width: 450px) {
+
+    .about-header h2 {
+
+        font-size: 32px;
+
+    }
+
+    .about-info h3 {
+
+        font-size: 29px;
+
+    }
+
+    .about-feature-card {
+
+        padding: 16px;
+
+    }
+
+    .about-stat-card {
+
+        padding: 22px 10px;
+
+    }
+
+    .about-stat-card strong {
+
+        font-size: 24px;
+
+    }
+
+}

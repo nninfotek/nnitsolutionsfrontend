@@ -1,0 +1,351 @@
+/* ===============================================================
+   NAVBAR RESPONSIVE
+=============================================================== */
+
+
+/* ===============================================================
+   TABLET
+=============================================================== */
+
+@media (max-width: 1100px) {
+
+    .navbar-container {
+        width:
+            calc(100% - 40px);
+
+        gap: 15px;
+    }
+
+    .navbar-menu {
+        gap: 0;
+    }
+
+    .navbar-link {
+        padding:
+            0 10px;
+
+        font-size: 13px;
+    }
+
+    .navbar-call {
+        min-width: 135px;
+
+        padding:
+            0 14px;
+
+        font-size: 12px;
+    }
+
+}
+
+
+/* ===============================================================
+   SMALL TABLET / MOBILE
+=============================================================== */
+
+@media (max-width: 850px) {
+
+    .navbar-container {
+        min-height: 78px;
+
+        width:
+            calc(100% - 30px);
+    }
+
+    .navbar-logo {
+        min-width: auto;
+
+        align-items: flex-start;
+    }
+
+    .navbar-logo-image {
+        width: 48px;
+
+        height: 48px;
+    }
+
+    .navbar-brand-name {
+        font-size: 11px;
+
+        letter-spacing: 0.4px;
+    }
+
+    .navbar-menu,
+    .navbar-call {
+        display: none;
+    }
+
+    .navbar-mobile-button {
+        display: flex;
+    }
+
+    .navbar-mobile-menu {
+        position: absolute;
+
+        top: calc(100% + 8px);
+
+        left: 15px;
+
+        right: 15px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        padding: 10px;
+
+        border:
+            1px solid
+            #dbe9f7;
+
+        border-radius: 17px;
+
+        background:
+            rgba(255, 255, 255, 0.98);
+
+        box-shadow:
+            0 20px 50px
+            rgba(15, 50, 85, 0.16);
+
+        backdrop-filter:
+            blur(18px);
+
+        animation:
+            mobileMenuIn
+            0.25s ease both;
+    }
+
+
+    .navbar-mobile-menu > a {
+        display: flex;
+
+        align-items: center;
+
+        gap: 10px;
+
+        padding:
+            13px
+            15px;
+
+        color:
+            #183b61;
+
+        text-decoration: none;
+
+        font-size: 14px;
+
+        font-weight: 700;
+
+        border-radius: 10px;
+
+        transition:
+            background 0.2s ease,
+            color 0.2s ease;
+    }
+
+
+    .navbar-mobile-menu > a:hover {
+        color:
+            #075fc7;
+
+        background:
+            #eef6ff;
+    }
+
+
+    .mobile-services-button {
+        width: 100%;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        padding:
+            13px
+            15px;
+
+        border: none;
+
+        border-radius: 10px;
+
+        background:
+            transparent;
+
+        color:
+            #183b61;
+
+        font-size: 14px;
+
+        font-weight: 700;
+
+        cursor: pointer;
+    }
+
+
+    .mobile-services-button:hover {
+        color:
+            #075fc7;
+
+        background:
+            #eef6ff;
+    }
+
+
+    .mobile-chevron {
+        font-size: 10px;
+
+        transition:
+            transform 0.25s ease;
+    }
+
+
+    .mobile-chevron.open {
+        transform:
+            rotate(180deg);
+    }
+
+
+    .mobile-services-dropdown {
+        display: flex;
+
+        flex-direction: column;
+
+        margin:
+            3px
+            0
+            5px;
+
+        padding-left: 8px;
+
+        border-left:
+            2px solid
+            #dcecff;
+
+        animation:
+            dropdownMobileIn
+            0.25s ease both;
+    }
+
+
+    .mobile-services-dropdown button {
+        display: flex;
+
+        align-items: center;
+
+        gap: 10px;
+
+        padding:
+            11px
+            12px;
+
+        border: none;
+
+        border-radius: 8px;
+
+        background:
+            transparent;
+
+        color:
+            #475569;
+
+        text-align: left;
+
+        font-size: 12px;
+
+        font-weight: 650;
+
+        cursor: pointer;
+    }
+
+
+    .mobile-services-dropdown button:hover {
+        color:
+            #075fc7;
+
+        background:
+            #eef6ff;
+    }
+
+
+    .mobile-services-dropdown button span {
+        color:
+            #075fc7;
+
+        font-size: 10px;
+
+        font-weight: 900;
+    }
+
+}
+
+
+/* ===============================================================
+   SMALL MOBILE
+=============================================================== */
+
+@media (max-width: 450px) {
+
+    .navbar-container {
+        width:
+            calc(100% - 22px);
+    }
+
+    .navbar-brand-name {
+        font-size: 10px;
+    }
+
+    .navbar-mobile-button {
+        width: 42px;
+
+        height: 42px;
+    }
+
+    .navbar-mobile-menu {
+        left: 10px;
+
+        right: 10px;
+    }
+
+}
+
+
+@keyframes mobileMenuIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-8px)
+            scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+
+}
+
+
+@keyframes dropdownMobileIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}

@@ -1,0 +1,26 @@
+/* ==========================================
+   File Name : index.css
+   Project   : NN-IT Solutions
+   Purpose   : Global Styles & Tailwind Import
+========================================== */
+
+/* Tailwind CSS Import */
+@import "tailwindcss";
+
+/* Reset CSS */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    color:#111827;
+}

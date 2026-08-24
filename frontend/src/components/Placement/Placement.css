@@ -1,0 +1,1083 @@
+/* ===============================================================
+   PLACEMENT SECTION
+=============================================================== */
+
+
+.placement-section {
+
+    position: relative;
+
+    min-height: 900px;
+
+    padding: 100px 0;
+
+    
+
+    background-image:
+        url("../../assets/images/placement/placement-background.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+
+}
+
+/* ===============================================================
+   BACKGROUND CIRCLES
+=============================================================== */
+
+.placement-bg-circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+}
+
+
+.placement-bg-left {
+
+    width: 350px;
+
+    height: 350px;
+
+    left: -180px;
+
+    bottom: -120px;
+
+    background:
+
+        rgba(37, 99, 235, 0.10);
+
+    filter: blur(20px);
+
+}
+
+
+.placement-bg-right {
+
+    width: 350px;
+
+    height: 350px;
+
+    right: -180px;
+
+    bottom: -120px;
+
+    background:
+
+        rgba(37, 99, 235, 0.10);
+
+    filter: blur(20px);
+
+}
+
+
+/* ===============================================================
+   MAIN CONTAINER
+=============================================================== */
+
+.placement-container {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: min(
+        1390px,
+        calc(100% - 80px)
+    );
+
+    margin: 0 auto;
+
+}
+
+
+/* ===============================================================
+   HEADING
+=============================================================== */
+
+.placement-heading {
+
+    text-align: center;
+
+    max-width: 900px;
+
+    margin: 0 auto 30px;
+
+}
+
+
+.placement-label {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+
+    color: #087cff;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.placement-label svg {
+
+    font-size: 18px;
+
+}
+
+
+.placement-heading h2 {
+
+    margin: 0;
+
+    font-size: clamp(
+        36px,
+        4vw,
+        48px
+    );
+
+    line-height: 1.15;
+
+    font-weight: 900;
+
+    color: #0b122b;
+
+}
+
+
+.placement-heading h2 span {
+
+    color: #1769e8;
+
+    margin-left: 10px;
+
+}
+
+
+.placement-heading p {
+
+    max-width: 850px;
+
+    margin: 18px auto 0;
+
+    color: #526079;
+
+    font-size: 17px;
+
+    line-height: 1.65;
+
+}
+
+
+/* ===============================================================
+   PLACEMENT STATS
+=============================================================== */
+
+.placement-stats {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.92
+    );
+
+    border: 1px solid
+        rgba(148, 163, 184, 0.18);
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 45px
+        rgba(15, 23, 42, 0.08);
+
+    overflow: hidden;
+
+    margin-top: 24px;
+
+}
+
+
+.placement-stat {
+
+    min-height: 190px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+
+.placement-stat:not(:last-child)::after {
+
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+
+    top: 25px;
+
+    bottom: 25px;
+
+    width: 1px;
+
+    background:
+        #e2e8f0;
+
+}
+
+
+.placement-stat-icon {
+
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        #e8f1ff;
+
+    color: #1769e8;
+
+    font-size: 25px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.placement-stat:nth-child(2)
+.placement-stat-icon {
+
+    background: #e9f9ee;
+
+    color: #45bf70;
+
+}
+
+
+.placement-stat:nth-child(3)
+.placement-stat-icon {
+
+    background: #f0eaff;
+
+    color: #6832e8;
+
+}
+
+
+.placement-stat:nth-child(4)
+.placement-stat-icon {
+
+    background: #fff0df;
+
+    color: #ff9418;
+
+}
+
+
+.placement-stat h3 {
+
+    margin: 0;
+
+    font-size: 38px;
+
+    font-weight: 900;
+
+    color: #1769e8;
+
+}
+
+
+.placement-stat:nth-child(2) h3 {
+
+    color: #45bf70;
+
+}
+
+
+.placement-stat:nth-child(3) h3 {
+
+    color: #5c2dcc;
+
+}
+
+
+.placement-stat:nth-child(4) h3 {
+
+    color: #f27d00;
+
+}
+
+
+.placement-stat strong {
+
+    margin-top: 2px;
+
+    font-size: 16px;
+
+    color: #26324a;
+
+}
+
+
+.placement-stat span {
+
+    margin-top: 3px;
+
+    font-size: 15px;
+
+    color: #526079;
+
+}
+
+
+/* ===============================================================
+   PARTNERS SECTION
+=============================================================== */
+
+.placement-partners-section {
+
+    margin-top: 25px;
+
+    text-align: center;
+
+}
+
+
+.placement-sub-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.placement-sub-heading span {
+
+    width: 32px;
+
+    height: 3px;
+
+    border-radius: 10px;
+
+    background: #1d78ed;
+
+    position: relative;
+
+}
+
+
+.placement-sub-heading span::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 6px;
+
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #1d78ed;
+
+    right: -3px;
+
+    top: -2px;
+
+}
+
+
+.placement-sub-heading h3 {
+
+    margin: 0;
+
+    font-size: 23px;
+
+    font-weight: 800;
+
+    color: #26324a;
+
+}
+
+
+/* ===============================================================
+   PARTNER LOGOS
+=============================================================== */
+
+.placement-partners {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, 1fr);
+
+    gap: 14px;
+
+    padding: 17px;
+
+    background:
+        rgba(255,255,255,0.94);
+
+    border: 1px solid
+        rgba(148,163,184,0.15);
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 35px
+        rgba(15,23,42,0.06);
+
+}
+
+
+.placement-partner {
+
+    height: 68px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px 15px;
+
+    background: white;
+
+    border: 1px solid
+        #e2e8f0;
+
+    border-radius: 9px;
+
+    transition:
+        0.3s ease;
+
+}
+
+
+.placement-partner:hover {
+
+    border-color: #9fc5ff;
+
+    box-shadow:
+        0 8px 20px
+        rgba(37,99,235,0.10);
+
+}
+
+
+.placement-partner img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    max-width: 145px;
+
+}
+
+
+.partner-placeholder {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #1769e8;
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+}
+
+
+/* ===============================================================
+   VIEW ALL BUTTON
+=============================================================== */
+
+.placement-outline-button {
+
+    margin-top: 10px;
+
+    height: 42px;
+
+    padding: 0 18px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    border: 1px solid #6da8ff;
+
+    border-radius: 8px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.8
+    );
+
+    color: #1769e8;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        0.3s ease;
+
+}
+
+
+.placement-outline-button:hover {
+
+    background: #1769e8;
+
+    color: white;
+
+    transform: translateY(-2px);
+
+}
+
+
+.placement-outline-button span {
+
+    font-size: 18px;
+
+}
+
+
+/* ===============================================================
+   STUDENTS SECTION
+=============================================================== */
+
+.placement-students-section {
+
+    margin-top: 25px;
+
+}
+
+
+.placement-heading-small {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+}
+
+
+.placement-heading-small h3 {
+
+    margin: 0;
+
+    font-size: 28px;
+
+    font-weight: 900;
+
+    color: #0b122b;
+
+}
+
+
+.placement-heading-small h3 span {
+
+    color: #1769e8;
+
+}
+
+
+.placement-heading-small p {
+
+    margin: 5px 0 0;
+
+    color: #526079;
+
+    font-size: 15px;
+
+}
+
+
+/* ===============================================================
+   STUDENT GRID
+=============================================================== */
+
+.placement-students {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 15px;
+
+}
+
+
+/* ===============================================================
+   STUDENT CARD
+=============================================================== */
+
+.placement-student-card {
+
+    position: relative;
+
+    min-height: 200px;
+
+    padding: 18px;
+
+    background:
+        rgba(255,255,255,0.96);
+
+    border: 1px solid
+        rgba(148,163,184,0.15);
+
+    border-radius: 13px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(15,23,42,0.06);
+
+    transition:
+        box-shadow 0.3s ease;
+
+}
+
+
+.placement-student-card:hover {
+
+    box-shadow:
+        0 15px 35px
+        rgba(15,23,42,0.12);
+
+}
+
+
+/* ===============================================================
+   STUDENT IMAGE
+=============================================================== */
+
+.student-image {
+
+    width: 94px;
+
+    height: 94px;
+
+    float: left;
+
+    margin-right: 13px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    background:
+        #e8edf4;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.student-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.student-placeholder {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dbeafe,
+            #eef2ff
+        );
+
+    color: #1769e8;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+}
+
+
+/* ===============================================================
+   STUDENT DETAILS
+=============================================================== */
+
+.student-details {
+
+    min-height: 100px;
+
+}
+
+
+.student-details h4 {
+
+    margin: 2px 0 5px;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    color: #111827;
+
+}
+
+
+.student-details p {
+
+    margin: 0 0 9px;
+
+    color: #526079;
+
+    font-size: 12px;
+
+}
+
+
+/* ===============================================================
+   COMPANY
+=============================================================== */
+
+.student-company {
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    color: #1769e8;
+
+    margin-top: 5px;
+
+}
+
+
+/* ===============================================================
+   PACKAGE
+=============================================================== */
+
+.student-package {
+
+    display: inline-block;
+
+    margin-top: 8px;
+
+    padding: 6px 10px;
+
+    border-radius: 7px;
+
+    background:
+        #eaf2ff;
+
+    color: #1769e8;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+}
+
+
+/* ===============================================================
+   RATING
+=============================================================== */
+
+.student-rating {
+
+    clear: both;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 4px;
+
+    padding-top: 14px;
+
+    color: #ffad00;
+
+    font-size: 14px;
+
+}
+
+
+/* ===============================================================
+   TABLET
+=============================================================== */
+
+@media (max-width: 1100px) {
+
+    .placement-container {
+
+        width:
+            calc(100% - 40px);
+
+    }
+
+
+    .placement-partners {
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+    }
+
+
+    .placement-students {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* ===============================================================
+   MOBILE
+=============================================================== */
+
+@media (max-width: 768px) {
+
+    .placement-section {
+
+        padding:
+            70px 0 80px;
+
+    }
+
+
+    .placement-container {
+
+        width:
+            calc(100% - 30px);
+
+    }
+
+
+    .placement-heading h2 {
+
+        font-size: 32px;
+
+    }
+
+
+    .placement-heading p {
+
+        font-size: 15px;
+
+    }
+
+
+    .placement-stats {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .placement-stat {
+
+        min-height: 165px;
+
+    }
+
+
+    .placement-stat:nth-child(2)::after {
+
+        display: none;
+
+    }
+
+
+    .placement-stat:nth-child(1)::after,
+    .placement-stat:nth-child(3)::after {
+
+        display: block;
+
+    }
+
+
+    .placement-stat h3 {
+
+        font-size: 30px;
+
+    }
+
+
+    .placement-partners {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .placement-sub-heading h3 {
+
+        font-size: 19px;
+
+    }
+
+
+    .placement-sub-heading span {
+
+        width: 20px;
+
+    }
+
+
+    .placement-students {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+/* ===============================================================
+   SMALL MOBILE
+=============================================================== */
+
+@media (max-width: 480px) {
+
+    .placement-stats {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .placement-stat {
+
+        min-height: 150px;
+
+    }
+
+
+    .placement-stat::after {
+
+        display: none !important;
+
+    }
+
+
+    .placement-partners {
+
+        grid-template-columns:
+            1fr 1fr;
+
+        padding: 10px;
+
+        gap: 8px;
+
+    }
+
+
+    .placement-partner {
+
+        height: 60px;
+
+    }
+
+
+    .placement-heading-small h3 {
+
+        font-size: 24px;
+
+    }
+
+}
