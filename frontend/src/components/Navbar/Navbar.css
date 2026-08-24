@@ -1,0 +1,1036 @@
+/* ===============================================================
+   NAVBAR
+   NN INFO TEK SOLUTIONS
+   PROFESSIONAL PREMIUM BLUE DESIGN
+=============================================================== */
+
+
+/* ===============================================================
+   MAIN NAVBAR
+=============================================================== */
+
+.navbar {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    background:
+        rgba(255, 255, 255, 0.94);
+
+    border-bottom:
+        1px solid rgba(20, 80, 150, 0.10);
+
+    box-shadow:
+        0 8px 35px rgba(15, 55, 100, 0.10);
+
+    backdrop-filter:
+        blur(20px);
+
+    -webkit-backdrop-filter:
+        blur(20px);
+
+    transition:
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+/* ===============================================================
+   NAVBAR TOP LIGHT EFFECT
+=============================================================== */
+
+.navbar::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #1268d9,
+            #42a5ff,
+            #1268d9,
+            transparent
+        );
+
+    opacity: 0.8;
+
+}
+
+
+/* ===============================================================
+   NAVBAR CONTAINER
+=============================================================== */
+
+.navbar-container {
+
+    width:
+        min(
+            1500px,
+            calc(100% - 60px)
+        );
+
+    min-height: 92px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 26px;
+
+}
+
+
+/* ===============================================================
+   LOGO
+=============================================================== */
+
+.navbar-logo {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-decoration: none;
+
+    flex-shrink: 0;
+
+    min-width: 150px;
+
+}
+
+
+/* ===============================================================
+   LOGO IMAGE
+=============================================================== */
+
+.navbar-logo-image {
+
+    width: 58px;
+    height: 58px;
+
+    object-fit: contain;
+
+    display: block;
+
+    transition:
+        transform 0.35s ease,
+        filter 0.35s ease;
+
+}
+
+
+.navbar-logo:hover
+.navbar-logo-image {
+
+    transform:
+        translateY(-2px)
+        scale(1.06);
+
+    filter:
+        drop-shadow(
+            0 7px 15px
+            rgba(18, 104, 217, 0.25)
+        );
+
+}
+
+
+/* ===============================================================
+   BRAND NAME
+=============================================================== */
+
+.navbar-brand-name {
+
+    margin-top: 5px;
+
+    color:
+        #123b70;
+
+    font-size:
+        14px;
+
+    line-height:
+        1;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        0.7px;
+
+    white-space:
+        nowrap;
+
+}
+
+
+/* ===============================================================
+   DESKTOP MENU
+=============================================================== */
+
+.navbar-menu {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 3px;
+
+    flex: 1;
+
+}
+
+
+/* ===============================================================
+   NAVBAR ITEM
+=============================================================== */
+
+.navbar-item {
+
+    position: relative;
+
+}
+
+
+/* ===============================================================
+   NAVIGATION LINK
+=============================================================== */
+
+.navbar-link {
+
+    position: relative;
+
+    min-height: 52px;
+
+    padding:
+        0 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    color:
+        #173a63;
+
+    text-decoration: none;
+
+    font-size:
+        15px;
+
+    font-weight:
+        750;
+
+    letter-spacing:
+        0.1px;
+
+    border-radius:
+        10px;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        transform 0.25s ease;
+
+}
+
+
+.navbar-link:hover {
+
+    color:
+        #075fc7;
+
+    background:
+        rgba(225, 240, 255, 0.75);
+
+    transform:
+        translateY(-1px);
+
+}
+
+
+/* ===============================================================
+   NAV LINK UNDERLINE
+=============================================================== */
+
+.navbar-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: 5px;
+
+    width: 0;
+
+    height: 3px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #075fc7,
+            #35a1ff
+        );
+
+    transform:
+        translateX(-50%);
+
+    transition:
+        width 0.3s ease;
+
+}
+
+
+.navbar-link:hover::after {
+
+    width: 28px;
+
+}
+
+
+/* ===============================================================
+   SERVICES LINK
+=============================================================== */
+
+.navbar-services-link {
+
+    cursor: pointer;
+
+}
+
+
+.services-arrow {
+
+    font-size:
+        10px;
+
+    transition:
+        transform 0.3s ease;
+
+}
+
+
+.navbar-services-item:hover
+.services-arrow {
+
+    transform:
+        rotate(180deg);
+
+}
+
+
+/* ===============================================================
+   SERVICES MEGA DROPDOWN
+=============================================================== */
+
+.services-dropdown {
+
+    position: absolute;
+
+    top:
+        calc(100% + 15px);
+
+    left: 50%;
+
+    width:
+        760px;
+
+    transform:
+        translateX(-50%)
+        translateY(12px);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease,
+        visibility 0.3s ease;
+
+}
+
+
+/* ===============================================================
+   SHOW DROPDOWN
+=============================================================== */
+
+.navbar-services-item:hover
+.services-dropdown {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+
+    transform:
+        translateX(-50%)
+        translateY(0);
+
+}
+
+
+/* ===============================================================
+   DROPDOWN ARROW
+=============================================================== */
+
+.services-dropdown::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -7px;
+
+    left: 50%;
+
+    width: 15px;
+
+    height: 15px;
+
+    background:
+        #ffffff;
+
+    transform:
+        translateX(-50%)
+        rotate(45deg);
+
+    border-left:
+        1px solid rgba(20, 80, 150, 0.08);
+
+    border-top:
+        1px solid rgba(20, 80, 150, 0.08);
+
+}
+
+
+/* ===============================================================
+   DROPDOWN INNER
+=============================================================== */
+
+.services-dropdown-inner {
+
+    position: relative;
+
+    background:
+        rgba(255, 255, 255, 0.98);
+
+    border:
+        1px solid rgba(35, 105, 190, 0.12);
+
+    border-radius:
+        20px;
+
+    padding:
+        26px;
+
+    box-shadow:
+        0 25px 70px
+        rgba(12, 55, 105, 0.18);
+
+    backdrop-filter:
+        blur(20px);
+
+}
+
+
+/* ===============================================================
+   DROPDOWN HEADER
+=============================================================== */
+
+.services-dropdown-header {
+
+    margin-bottom:
+        20px;
+
+}
+
+
+.services-dropdown-label {
+
+    display: inline-block;
+
+    color:
+        #1268d9;
+
+    font-size:
+        11px;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        1.5px;
+
+    margin-bottom:
+        5px;
+
+}
+
+
+.services-dropdown-header h3 {
+
+    margin:
+        0 0 5px;
+
+    color:
+        #0d2344;
+
+    font-size:
+        25px;
+
+    font-weight:
+        900;
+
+}
+
+
+.services-dropdown-header p {
+
+    margin: 0;
+
+    max-width:
+        600px;
+
+    color:
+        #60728a;
+
+    font-size:
+        13px;
+
+    line-height:
+        1.6;
+
+}
+
+
+/* ===============================================================
+   SERVICES GRID
+=============================================================== */
+
+.services-dropdown-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap:
+        12px;
+
+}
+
+
+/* ===============================================================
+   SERVICE CARD
+=============================================================== */
+
+.service-dropdown-card {
+
+    position:
+        relative;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        14px;
+
+    padding:
+        17px;
+
+    min-height:
+        105px;
+
+    text-decoration:
+        none;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #f5f9ff
+        );
+
+    border:
+        1px solid
+        #e2edf9;
+
+    border-radius:
+        15px;
+
+    overflow:
+        hidden;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.service-dropdown-card::before {
+
+    content: "";
+
+    position:
+        absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 3px;
+    height: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            #075fc7,
+            #42a5ff
+        );
+
+    transition:
+        height 0.3s ease;
+
+}
+
+
+.service-dropdown-card:hover {
+
+    transform:
+        translateY(-4px);
+
+    border-color:
+        #bcdcff;
+
+    box-shadow:
+        0 12px 30px
+        rgba(20, 90, 170, 0.12);
+
+}
+
+
+.service-dropdown-card:hover::before {
+
+    height: 100%;
+
+}
+
+
+/* ===============================================================
+   SERVICE ICON
+=============================================================== */
+
+.service-dropdown-icon {
+
+    width:
+        48px;
+
+    height:
+        48px;
+
+    flex-shrink:
+        0;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    color:
+        #1268d9;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e8f3ff,
+            #d6eaff
+        );
+
+    border:
+        1px solid
+        #cce2fa;
+
+    border-radius:
+        13px;
+
+    font-size:
+        20px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+
+}
+
+
+.service-dropdown-card:hover
+.service-dropdown-icon {
+
+    transform:
+        scale(1.08)
+        rotate(-3deg);
+
+    background:
+        linear-gradient(
+            135deg,
+            #1268d9,
+            #2996f5
+        );
+
+    color:
+        #ffffff;
+
+}
+
+
+/* ===============================================================
+   SERVICE CONTENT
+=============================================================== */
+
+.service-dropdown-content {
+
+    flex:
+        1;
+
+}
+
+
+.service-dropdown-content h4 {
+
+    margin:
+        0 0 5px;
+
+    color:
+        #10294d;
+
+    font-size:
+        14px;
+
+    font-weight:
+        850;
+
+}
+
+
+.service-dropdown-content p {
+
+    margin:
+        0;
+
+    color:
+        #718197;
+
+    font-size:
+        11.5px;
+
+    line-height:
+        1.5;
+
+}
+
+
+/* ===============================================================
+   SERVICE ARROW
+=============================================================== */
+
+.service-dropdown-arrow {
+
+    width:
+        28px;
+
+    height:
+        28px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    color:
+        #1268d9;
+
+    border-radius:
+        50%;
+
+    background:
+        #edf6ff;
+
+    font-size:
+        10px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+
+}
+
+
+.service-dropdown-card:hover
+.service-dropdown-arrow {
+
+    transform:
+        translateX(4px);
+
+    color:
+        #ffffff;
+
+    background:
+        #1268d9;
+
+}
+
+
+/* ===============================================================
+   DROPDOWN FOOTER
+=============================================================== */
+
+.services-dropdown-footer {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    margin-top:
+        20px;
+
+    padding-top:
+        18px;
+
+    border-top:
+        1px solid
+        #e8eff7;
+
+}
+
+
+.services-dropdown-footer span {
+
+    color:
+        #718197;
+
+    font-size:
+        12px;
+
+}
+
+
+.services-dropdown-footer a {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    color:
+        #1268d9;
+
+    text-decoration:
+        none;
+
+    font-size:
+        12px;
+
+    font-weight:
+        800;
+
+    transition:
+        gap 0.25s ease;
+
+}
+
+
+.services-dropdown-footer a:hover {
+
+    gap:
+        12px;
+
+}
+
+
+/* ===============================================================
+   CALL BUTTON
+=============================================================== */
+
+.navbar-call {
+
+    min-width:
+        160px;
+
+    height:
+        48px;
+
+    padding:
+        0 20px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        9px;
+
+    color:
+        #ffffff;
+
+    text-decoration:
+        none;
+
+    font-size:
+        14px;
+
+    font-weight:
+        800;
+
+    border-radius:
+        25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #075fc7,
+            #1683e8
+        );
+
+    box-shadow:
+        0 8px 22px
+        rgba(7, 95, 199, 0.22);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+
+}
+
+
+.navbar-call:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 14px 30px
+        rgba(7, 95, 199, 0.32);
+
+}
+
+
+/* ===============================================================
+   MOBILE BUTTON
+=============================================================== */
+
+.navbar-mobile-button {
+
+    display:
+        none;
+
+    width:
+        46px;
+
+    height:
+        46px;
+
+    border:
+        1px solid
+        #d5e5f5;
+
+    border-radius:
+        12px;
+
+    color:
+        #075fc7;
+
+    background:
+        #f3f8ff;
+
+    font-size:
+        20px;
+
+    cursor:
+        pointer;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    transition:
+        all 0.25s ease;
+
+}
+
+
+.navbar-mobile-button:hover {
+
+    background:
+        #e5f1ff;
+
+    transform:
+        scale(1.04);
+
+}

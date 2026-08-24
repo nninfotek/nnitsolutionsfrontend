@@ -1,0 +1,464 @@
+/* ===============================================================
+   SERVICES RESPONSIVE
+=============================================================== */
+
+
+/* ===============================================================
+   LARGE TABLET
+=============================================================== */
+
+@media (max-width: 1100px) {
+
+    .services-accordion {
+        width:
+            calc(100% - 40px);
+    }
+
+    .service-highlights {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .consulting-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* ===============================================================
+   TABLET
+=============================================================== */
+
+@media (max-width: 850px) {
+
+    .services-section {
+        padding:
+            90px 0 100px;
+    }
+
+    .services-header {
+        margin-bottom:
+            40px;
+    }
+
+    .service-accordion-header {
+        grid-template-columns:
+            45px
+            50px
+            1fr
+            42px;
+
+        gap:
+            12px;
+
+        padding:
+            18px;
+    }
+
+    .service-header-number {
+        width:
+            38px;
+
+        height:
+            38px;
+    }
+
+    .service-header-icon {
+        width:
+            48px;
+
+        height:
+            48px;
+    }
+
+    .service-header-content h3 {
+        font-size:
+            17px;
+    }
+
+    .service-expanded {
+        padding:
+            0 20px 28px;
+    }
+
+    .training-grid,
+    .development-columns {
+        grid-template-columns:
+            1fr;
+    }
+
+    .service-highlights {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .consulting-bottom,
+    .staffing-layout {
+        grid-template-columns:
+            1fr;
+    }
+
+    .consulting-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .why-staffing-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* ===============================================================
+   MOBILE
+=============================================================== */
+
+@media (max-width: 650px) {
+
+    .services-section {
+        padding:
+            75px 0 80px;
+    }
+
+    .services-header {
+        width:
+            calc(100% - 30px);
+    }
+
+    .services-header h2 {
+        font-size:
+            36px;
+
+        letter-spacing:
+            -1px;
+    }
+
+    .services-header p {
+        font-size:
+            13px;
+    }
+
+    .services-accordion {
+        width:
+            calc(100% - 22px);
+
+        gap:
+            11px;
+    }
+
+    .service-accordion-header {
+        min-height:
+            86px;
+
+        grid-template-columns:
+            35px
+            43px
+            1fr
+            32px;
+
+        gap:
+            9px;
+
+        padding:
+            14px;
+    }
+
+    .service-header-number {
+        width:
+            32px;
+
+        height:
+            32px;
+
+        border-radius:
+            9px;
+
+        font-size:
+            10px;
+    }
+
+    .service-header-icon {
+        width:
+            40px;
+
+        height:
+            40px;
+
+        border-radius:
+            11px;
+
+        font-size:
+            16px;
+    }
+
+    .service-header-content > span {
+        font-size:
+            8px;
+
+        letter-spacing:
+            1.2px;
+    }
+
+    .service-header-content h3 {
+        font-size:
+            13px;
+
+        line-height:
+            1.3;
+    }
+
+    .service-header-content p {
+        margin-top:
+            3px;
+
+        font-size:
+            9px;
+
+        line-height:
+            1.4;
+    }
+
+    .service-header-arrow {
+        width:
+            31px;
+
+        height:
+            31px;
+
+        font-size:
+            9px;
+    }
+
+    .service-expanded {
+        padding:
+            0 13px 22px;
+    }
+
+    .service-description-box {
+        margin:
+            17px 0;
+
+        padding:
+            14px;
+
+    }
+
+    .service-description-box p {
+        font-size:
+            11px;
+
+        line-height:
+            1.7;
+    }
+
+    .service-info-panel,
+    .development-panel,
+    .staffing-panel,
+    .industries-panel {
+        padding:
+            16px;
+
+        border-radius:
+            13px;
+    }
+
+    .panel-heading h3 {
+        font-size:
+            14px;
+    }
+
+    .training-grid {
+        gap:
+            11px;
+    }
+
+    .course-list {
+        grid-template-columns:
+            1fr;
+    }
+
+    .service-info-panel li {
+        font-size:
+            11px;
+    }
+
+    .service-highlights {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap:
+            9px;
+    }
+
+    .highlight-card {
+        padding:
+            15px 9px;
+    }
+
+    .highlight-icon {
+        width:
+            38px;
+
+        height:
+            38px;
+    }
+
+    .highlight-card h4 {
+        font-size:
+            10px;
+    }
+
+    .highlight-card p {
+        font-size:
+            9px;
+    }
+
+    .process-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .benefits-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+    .consulting-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+    .consulting-card {
+        padding:
+            19px;
+    }
+
+    .approach-grid {
+        display:
+            grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap:
+            10px;
+    }
+
+    .approach-arrow {
+        display:
+            none;
+    }
+
+    .approach-item {
+        min-width:
+            0;
+    }
+
+    .staffing-list {
+        grid-template-columns:
+            1fr;
+    }
+
+    .industries-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .why-staffing-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+}
+
+
+/* ===============================================================
+   SMALL MOBILE
+=============================================================== */
+
+@media (max-width: 420px) {
+
+    .services-header h2 {
+        font-size:
+            32px;
+    }
+
+    .services-label {
+        font-size:
+            10px;
+
+        gap:
+            7px;
+    }
+
+    .services-label::before,
+    .services-label::after {
+        width:
+            23px;
+    }
+
+    .service-accordion-header {
+        grid-template-columns:
+            30px
+            38px
+            1fr
+            29px;
+
+        gap:
+            7px;
+
+        padding:
+            12px 10px;
+    }
+
+    .service-header-number {
+        width:
+            28px;
+
+        height:
+            28px;
+    }
+
+    .service-header-icon {
+        width:
+            36px;
+
+        height:
+            36px;
+    }
+
+    .service-header-content h3 {
+        font-size:
+            11px;
+    }
+
+    .service-header-content p {
+        display:
+            none;
+    }
+
+    .service-highlights {
+        grid-template-columns:
+            1fr;
+    }
+
+    .process-grid {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .industries-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+}

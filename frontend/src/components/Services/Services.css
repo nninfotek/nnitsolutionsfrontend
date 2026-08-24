@@ -1,0 +1,1569 @@
+/* =========================================================
+   SERVICES SECTION
+========================================================= */
+
+.services-section {
+  position: relative;
+  padding: 110px 0 130px;
+  overflow: hidden;
+  background: #f5f8ff;
+  color: #0b1b3a;
+}
+
+/* =========================================================
+   BACKGROUND
+========================================================= */
+
+.services-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(245, 249, 255, 0.96),
+      rgba(237, 244, 255, 0.91)
+    ),
+    url("/images/services-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.services-section::before {
+  content: "";
+
+  position: absolute;
+
+  width: 420px;
+  height: 420px;
+
+  top: -200px;
+  right: -150px;
+
+  background: rgba(37, 99, 235, 0.12);
+
+  border-radius: 50%;
+
+  filter: blur(10px);
+
+  animation: floatingShape 8s ease-in-out infinite;
+}
+
+.services-section::after {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  bottom: -150px;
+  left: -100px;
+
+  background: rgba(59, 130, 246, 0.12);
+
+  border-radius: 50%;
+
+  animation: floatingShape 10s ease-in-out infinite reverse;
+}
+
+.services-container {
+  width: min(1200px, 92%);
+  margin: auto;
+
+  position: relative;
+  z-index: 2;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.services-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #1769ff;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.section-tag span {
+  width: 35px;
+  height: 2px;
+
+  background: #1769ff;
+
+  border-radius: 10px;
+}
+
+.services-heading h2 {
+  margin: 15px 0 10px;
+
+  font-size: clamp(38px, 5vw, 62px);
+
+  line-height: 1.05;
+
+  font-weight: 800;
+
+  color: #071936;
+}
+
+.services-heading h2 span {
+  position: relative;
+
+  display: inline-block;
+
+  color: #1769ff;
+}
+
+/* Animated heading underline */
+
+.services-heading h2 span::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -6px;
+
+  width: 100%;
+  height: 5px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    90deg,
+    #1769ff,
+    #60a5fa
+  );
+
+  transform: scaleX(0);
+
+  transform-origin: left;
+
+  animation: headingHighlight 0.8s ease forwards;
+
+  animation-delay: 0.3s;
+}
+
+.services-heading p {
+  color: #53637d;
+
+  line-height: 1.7;
+
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   SERVICE TABS
+========================================================= */
+
+.service-tabs {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 14px;
+
+  margin-bottom: 45px;
+}
+
+.service-tabs button {
+  border: 1px solid rgba(37, 99, 235, 0.12);
+
+  background: rgba(255, 255, 255, 0.82);
+
+  padding: 18px 15px;
+
+  border-radius: 16px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  color: #233553;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 30px rgba(30, 64, 175, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service-tabs button:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 15px 35px rgba(30, 64, 175, 0.13);
+}
+
+.service-tabs button.active {
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #1261f3,
+    #3485ff
+  );
+
+  box-shadow:
+    0 15px 35px rgba(37, 99, 235, 0.28);
+}
+
+
+/* =========================================================
+   TAB ICON
+========================================================= */
+
+.tab-icon {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #e1edff
+  );
+
+  color: #1769ff;
+
+  font-size: 19px;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.service-tabs button:hover .tab-icon {
+  transform: rotate(-6deg) scale(1.08);
+}
+
+.service-tabs button.active .tab-icon {
+  color: #1769ff;
+
+  background: white;
+
+  transform: scale(1.08);
+}
+
+
+/* =========================================================
+   ACTIVE SERVICE
+========================================================= */
+
+.service-content {
+  animation: serviceReveal 0.6s ease both;
+}
+
+
+/* =========================================================
+   SERVICE INTRO
+========================================================= */
+
+.service-intro {
+  display: flex;
+
+  align-items: center;
+
+  gap: 22px;
+
+  padding: 28px;
+
+  background: rgba(255, 255, 255, 0.82);
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 20px 55px rgba(30, 64, 175, 0.08);
+
+  backdrop-filter: blur(15px);
+
+  margin-bottom: 30px;
+}
+
+
+/* =========================================================
+   MAIN SERVICE ICON
+========================================================= */
+
+.service-main-icon {
+  position: relative;
+
+  width: 70px;
+  height: 70px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  color: white;
+
+  font-size: 28px;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #1261f3,
+    #4f91ff
+  );
+
+  box-shadow:
+    0 12px 25px rgba(37, 99, 235, 0.25);
+
+  animation: iconFloat 4s ease-in-out infinite;
+}
+
+.service-main-icon::after {
+  content: "";
+
+  position: absolute;
+
+  inset: -5px;
+
+  border-radius: 24px;
+
+  border: 1px solid rgba(37, 99, 235, 0.18);
+
+  animation: iconPulse 2.5s ease-in-out infinite;
+}
+
+.service-intro h3 {
+  margin: 0 0 8px;
+
+  font-size: 28px;
+
+  color: #071936;
+}
+
+.service-intro p {
+  margin: 0;
+
+  color: #5c6b83;
+}
+
+.service-tagline {
+  display: inline-block;
+
+  margin-top: 12px;
+
+  color: #1769ff;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   TRAINING GRID
+========================================================= */
+
+.training-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 25px;
+
+  margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   INFO CARD
+========================================================= */
+
+.info-card {
+  padding: 28px;
+
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.88);
+
+  border: 1px solid rgba(37, 99, 235, 0.08);
+
+  box-shadow:
+    0 15px 45px rgba(30, 64, 175, 0.07);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+
+  animation: serviceReveal 0.6s ease both;
+}
+
+.info-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 25px 55px rgba(30, 64, 175, 0.13);
+}
+
+.info-card-title {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  margin-bottom: 20px;
+}
+
+.info-card-title span {
+  width: 45px;
+  height: 45px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+
+  color: #1769ff;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #e1edff
+  );
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.info-card:hover .info-card-title span {
+  transform: translateY(-4px) scale(1.06);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.15);
+}
+
+.info-card-title h3 {
+  margin: 0;
+
+  font-size: 20px;
+}
+
+.info-card ul {
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+}
+
+.info-card li {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 10px;
+
+  padding: 9px 0;
+
+  color: #45556f;
+
+  line-height: 1.5;
+
+  transition:
+    transform 0.25s ease;
+}
+
+.info-card li:hover {
+  transform: translateX(4px);
+}
+
+.info-card li > svg {
+  color: #1769ff;
+
+  margin-top: 4px;
+
+  flex-shrink: 0;
+
+  transition: transform 0.25s ease;
+}
+
+.info-card li:hover > svg {
+  transform: scale(1.15);
+}
+
+.info-card li span {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.info-card li strong {
+  color: #182b4a;
+}
+
+.info-card li small {
+  color: #6d7b90;
+
+  margin-top: 3px;
+}
+
+
+/* =========================================================
+   TWO COLUMN SERVICE
+========================================================= */
+
+.two-column-service {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 25px;
+
+  margin-bottom: 35px;
+}
+
+
+/* =========================================================
+   SERVICE LIST
+========================================================= */
+
+.service-list {
+  background: rgba(255, 255, 255, 0.8);
+
+  border-radius: 22px;
+
+  padding: 25px;
+
+  box-shadow:
+    0 15px 40px rgba(30, 64, 175, 0.07);
+}
+
+.list-items {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.service-list-item {
+  display: flex;
+
+  gap: 15px;
+
+  padding: 17px;
+
+  background: white;
+
+  border-radius: 15px;
+
+  border: 1px solid #e8effa;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+  animation: serviceReveal 0.5s ease both;
+
+  animation-delay: var(--delay);
+}
+
+.service-list-item:hover {
+  transform: translateX(6px);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.1);
+}
+
+.list-icon {
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  color: #1769ff;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #e1edff
+  );
+
+  border-radius: 12px;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service-list-item:hover .list-icon {
+  transform: scale(1.08) rotate(-5deg);
+
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.15);
+}
+
+.service-list-item h4 {
+  margin: 0 0 5px;
+
+  color: #102443;
+
+  font-size: 16px;
+}
+
+.service-list-item p {
+  margin: 0;
+
+  color: #66748b;
+
+  line-height: 1.5;
+
+  font-size: 14px;
+}
+
+.service-list-item ul {
+  list-style: none;
+
+  margin: 10px 0 0;
+
+  padding: 0;
+}
+
+.service-list-item li {
+  display: flex;
+
+  gap: 7px;
+
+  color: #617089;
+
+  font-size: 13px;
+
+  margin: 5px 0;
+}
+
+.service-list-item li svg {
+  color: #1769ff;
+
+  margin-top: 3px;
+
+  transition: transform 0.25s ease;
+}
+
+.service-list-item li:hover svg {
+  transform: scale(1.15);
+}
+
+
+/* =========================================================
+   CONSULTING
+========================================================= */
+
+.consulting-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+
+  margin-bottom: 50px;
+}
+
+.consulting-card {
+  display: flex;
+
+  gap: 18px;
+
+  padding: 25px;
+
+  background: rgba(255, 255, 255, 0.86);
+
+  border-radius: 20px;
+
+  border: 1px solid rgba(37, 99, 235, 0.08);
+
+  box-shadow:
+    0 12px 35px rgba(30, 64, 175, 0.06);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+
+  animation: serviceReveal 0.6s ease both;
+
+  animation-delay: var(--delay);
+}
+
+.consulting-card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 20px 45px rgba(30, 64, 175, 0.12);
+}
+
+.card-icon {
+  width: 52px;
+  height: 52px;
+
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  color: #1769ff;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #e1edff
+  );
+
+  border-radius: 15px;
+
+  font-size: 21px;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.consulting-card:hover .card-icon {
+  transform: translateY(-4px) scale(1.08);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.15);
+}
+
+.service-number {
+  color: #1769ff;
+
+  font-size: 12px;
+
+  font-weight: 800;
+}
+
+.consulting-card h4 {
+  margin: 5px 0 12px;
+
+  font-size: 18px;
+}
+
+.consulting-card ul {
+  list-style: none;
+
+  margin: 0;
+
+  padding: 0;
+}
+
+.consulting-card li {
+  display: flex;
+
+  gap: 8px;
+
+  color: #68778e;
+
+  font-size: 13px;
+
+  margin: 6px 0;
+}
+
+.consulting-card li svg {
+  color: #1769ff;
+
+  flex-shrink: 0;
+
+  margin-top: 3px;
+
+  transition: transform 0.25s ease;
+}
+
+.consulting-card li:hover svg {
+  transform: scale(1.15);
+}
+
+
+/* =========================================================
+   SUB HEADING
+========================================================= */
+
+.sub-heading {
+  text-align: center;
+
+  margin: 45px 0 25px;
+}
+
+.sub-heading.left {
+  text-align: left;
+}
+
+.sub-heading span {
+  color: #1769ff;
+
+  font-size: 12px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.sub-heading h3 {
+  margin: 7px 0 0;
+
+  font-size: 28px;
+
+  color: #0a1d3b;
+}
+
+
+/* =========================================================
+   APPROACH
+========================================================= */
+
+.approach-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 18px;
+
+  margin-bottom: 45px;
+}
+
+.approach-card {
+  position: relative;
+
+  text-align: center;
+
+  padding: 25px 15px;
+
+  background: white;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 30px rgba(30, 64, 175, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.approach-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 20px 40px rgba(30, 64, 175, 0.12);
+}
+
+.approach-icon {
+  width: 55px;
+  height: 55px;
+
+  margin: 0 auto 12px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  color: #1769ff;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #e1edff
+  );
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.approach-card:hover .approach-icon {
+  transform: scale(1.1);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.15);
+}
+
+.approach-card strong {
+  display: block;
+
+  font-size: 17px;
+}
+
+.approach-card p {
+  color: #68778e;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+.approach-arrow {
+  position: absolute;
+
+  right: -18px;
+
+  top: 43%;
+
+  color: #1769ff;
+
+  animation: arrowMove 1.5s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   STAFFING
+========================================================= */
+
+.staffing-layout {
+  display: grid;
+
+  grid-template-columns: 1.2fr 0.8fr;
+
+  gap: 25px;
+}
+
+.industry-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 12px;
+}
+
+.industry-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 16px;
+
+  background: white;
+
+  border-radius: 13px;
+
+  color: #334563;
+
+  font-size: 14px;
+
+  box-shadow:
+    0 8px 22px rgba(30, 64, 175, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.industry-item:hover {
+  transform: translateX(5px);
+
+  color: #1769ff;
+
+  box-shadow:
+    0 12px 25px rgba(37, 99, 235, 0.1);
+}
+
+.industry-item svg {
+  color: #1769ff;
+
+  transition: transform 0.25s ease;
+}
+
+.industry-item:hover svg {
+  transform: scale(1.15);
+}
+
+
+/* =========================================================
+   HIGHLIGHTS
+========================================================= */
+
+.highlight-section {
+  margin-top: 45px;
+}
+
+.highlight-grid {
+  display: grid;
+
+  grid-template-columns: repeat(5, 1fr);
+
+  gap: 15px;
+}
+
+.highlight-card {
+  text-align: center;
+
+  padding: 25px 15px;
+
+  background: white;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 30px rgba(30, 64, 175, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 20px 40px rgba(30, 64, 175, 0.12);
+}
+
+.highlight-card > div {
+  width: 50px;
+  height: 50px;
+
+  margin: auto;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #e1edff
+  );
+
+  color: #1769ff;
+
+  font-size: 20px;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.highlight-card:hover > div {
+  transform: scale(1.1);
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.15);
+}
+
+.highlight-card h4 {
+  margin: 12px 0 5px;
+}
+
+.highlight-card p {
+  margin: 0;
+
+  color: #6b7890;
+
+  font-size: 12px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   PROCESS
+========================================================= */
+
+.process-wrapper {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 25px;
+
+  margin: 40px 0;
+
+  background: rgba(255, 255, 255, 0.85);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 12px 35px rgba(30, 64, 175, 0.07);
+
+  overflow-x: auto;
+}
+
+.process-item {
+  min-width: 100px;
+
+  text-align: center;
+}
+
+.process-number {
+  width: 45px;
+  height: 45px;
+
+  margin: auto auto 8px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #1261f3,
+    #4b8cff
+  );
+
+  font-weight: 800;
+
+  box-shadow:
+    0 8px 18px rgba(37, 99, 235, 0.2);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.process-item:hover .process-number {
+  transform: scale(1.12);
+
+  box-shadow:
+    0 12px 25px rgba(37, 99, 235, 0.3);
+}
+
+.process-item span {
+  color: #2f405b;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.process-arrow {
+  flex-shrink: 0;
+
+  color: #1769ff;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes serviceReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+@keyframes headingHighlight {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes iconFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes iconPulse {
+  0%,
+  100% {
+    transform: scale(1);
+
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: scale(1.08);
+
+    opacity: 0;
+  }
+}
+
+@keyframes floatingShape {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(-20px, 20px);
+  }
+}
+
+@keyframes arrowMove {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+.reveal {
+  animation: serviceReveal 0.7s ease both;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+  .service-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .training-grid,
+  .two-column-service,
+  .consulting-grid,
+  .staffing-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 650px) {
+  .services-section {
+    padding: 75px 0;
+  }
+
+  .services-heading h2 {
+    font-size: 38px;
+  }
+
+  .services-heading p br {
+    display: none;
+  }
+
+  .service-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .service-tabs button {
+    justify-content: flex-start;
+  }
+
+  .service-intro {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .highlight-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .industry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .approach-arrow {
+    display: none;
+  }
+
+  .process-wrapper {
+    justify-content: flex-start;
+  }
+}
+
+/* =========================================================
+   ICON ANIMATIONS
+========================================================= */
+
+.tab-icon,
+.service-main-icon,
+.info-card-title span,
+.list-icon,
+.card-icon,
+.approach-icon,
+.highlight-icon,
+.process-number {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+
+/* Navigation icons */
+
+.service-tabs button:hover .tab-icon {
+  transform: rotate(-5deg) scale(1.08);
+}
+
+
+/* Main service icon */
+
+.service-intro:hover .service-main-icon {
+  transform: translateY(-6px) scale(1.06);
+  box-shadow:
+    0 18px 35px rgba(37, 99, 235, 0.3);
+}
+
+
+/* Info card icon */
+
+.info-card:hover .info-card-title span {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+
+/* List icons */
+
+.service-list-item:hover .list-icon {
+  transform: scale(1.08);
+}
+
+
+/* Consulting icons */
+
+.consulting-card:hover .card-icon {
+  transform: translateY(-4px) rotate(-4deg);
+}
+
+
+/* Approach icons */
+
+.approach-card:hover .approach-icon {
+  transform: scale(1.1);
+}
+
+
+/* Highlight icons */
+
+.highlight-card:hover .highlight-icon {
+  transform: scale(1.12) rotate(-5deg);
+}
+
+
+/* Process icons */
+
+.process-item:hover .process-number {
+  transform: scale(1.1);
+}
+
+
+/* =========================================================
+   HEADING HIGHLIGHT
+========================================================= */
+
+.services-heading h2 span,
+.sub-heading h3 span,
+.service-intro h3 .title-highlight,
+.info-card-title h3 .title-highlight,
+.service-list-item h4 .title-highlight {
+  position: relative;
+  display: inline-block;
+  color: #1769ff;
+}
+
+
+/* underline / glow effect */
+
+.services-heading h2 span::after,
+.sub-heading h3 span::after,
+.service-intro h3 .title-highlight::after,
+.info-card-title h3 .title-highlight::after,
+.service-list-item h4 .title-highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+
+  width: 100%;
+  height: 4px;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    90deg,
+    #1769ff,
+    #65a3ff
+  );
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition: transform 0.35s ease;
+}
+
+
+.services-heading:hover h2 span::after,
+.sub-heading:hover h3 span::after,
+.service-intro:hover h3 .title-highlight::after,
+.info-card:hover h3 .title-highlight::after {
+  transform: scaleX(1);
+}
+
+
+/* =========================================================
+   HIGHLIGHT CARD ICON
+========================================================= */
+
+.highlight-icon {
+  width: 55px;
+  height: 55px;
+
+  margin: 0 auto 12px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #dbeafe
+  );
+
+  color: #1769ff;
+
+  font-size: 21px;
+
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.08);
+}
+
+
+/* =========================================================
+   ITEM ICON
+========================================================= */
+
+.info-card li .item-icon {
+  color: #1769ff;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.simple-item {
+  color: #45556f;
+}
+
+
+/* =========================================================
+   REVEAL STAGGER
+========================================================= */
+
+.reveal {
+  animation:
+    serviceReveal 0.7s ease both;
+  animation-delay: var(--delay, 0s);
+}
+
+
+/* =========================================================
+   SERVICE CONTENT TRANSITION
+========================================================= */
+
+.service-content {
+  animation:
+    serviceReveal 0.55s ease both;
+}
+
+
+/* =========================================================
+   PROCESS ICON SUPPORT
+========================================================= */
+
+.process-number svg {
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   REDUCE MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .reveal,
+  .service-content,
+  .service-main-icon,
+  .services-section::before,
+  .services-section::after {
+    animation: none;
+  }
+
+  .tab-icon,
+  .service-main-icon,
+  .info-card-title span,
+  .list-icon,
+  .card-icon,
+  .approach-icon,
+  .highlight-icon,
+  .process-number {
+    transition: none;
+  }
+
+}
