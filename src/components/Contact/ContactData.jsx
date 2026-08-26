@@ -44,9 +44,10 @@ export const courses = [
 export const contactInfo = {
 
     address: [
-        "2nd Floor, Above HDFC Bank,",
-        "Dwaraka Nagar, Nellore,",
-        "Andhra Pradesh - 524003"
+        "Upstair Kissan Supermarket, 1st Floor,",
+        "Beside Sai Baba Temple,",
+        "Shar Road, Sullurpet, Tirupathi (dt),",
+        "Andhra Pradesh - 524121"
     ],
 
     phone: [
@@ -72,7 +73,7 @@ export const contactInfo = {
 // ===============================================================
 
 export const googleMapLink =
-    "https://www.google.com/maps/dir/16.3446784,80.4421632/Nellore,+Andhra+Pradesh/@15.3904727,79.5490879,9z";
+    "https://www.google.com/maps?q=13.6983849,80.0281256";
 
 
 // ===============================================================
@@ -83,7 +84,7 @@ export const officeLocation = {
 
     name: "NN Info Tek Solutions",
 
-    address: "Dwaraka Nagar, Nellore",
+    address: "Beside Sai Baba Temple, Shar Road, Sullurpet",
 
     state: "Andhra Pradesh - 524003"
 
